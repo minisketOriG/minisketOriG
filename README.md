@@ -11,9 +11,8 @@
 
 # 📊 GitHub Stats:
 <p align="center">
+  ![github_stats](https://streak-stats.demolab.com/?user=minisketOriG&theme=merko&hide_border=false)
   <img src="https://streak-stats.demolab.com/?user=minisketOriG&theme=merko&hide_border=false" valign="top" alt="GitHub Streak Stats" />
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=minisketOriG&theme=merko&hide_border=false&include_all_commits=false&count_private=false&layout=compact" valign="top" alt="Top Langs" />
 </p>
 
 ---
