@@ -1,6 +1,6 @@
 
 # Generate snake for my contribution
-name: GitHub Snake Game
+name: GitHub Contribution Snake Graph
 
 on:
 
@@ -36,7 +36,7 @@ jobs:
 
       - name: Checkout Repository
 
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
 
 
 
