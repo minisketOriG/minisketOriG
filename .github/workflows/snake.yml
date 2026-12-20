@@ -74,7 +74,7 @@ jobs:
 
       - name: Deploy to Output Branch
 
-        uses: peaceiris/actions-gh-pages@v3
+        uses: peaceiris/actions-gh-pages@v4
 
         with:
 
@@ -83,7 +83,5 @@ jobs:
           publish_dir: ./dist
 
           publish_branch: output
-
-          # Optionally, you can set a custom commit message
-
-          commit_message: "Update snake animation"
+          
+          commit_message: "Contribution Snake Graph Drawn"
