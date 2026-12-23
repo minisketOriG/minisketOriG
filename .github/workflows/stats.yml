@@ -23,7 +23,7 @@ jobs:
           card: top-langs
           options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&theme=blue_navy
           path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.STAT_TOKEN }}
                  
       - name: Commit top languages card
         run: |
