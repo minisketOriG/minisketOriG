@@ -3,10 +3,14 @@ name: Update Top Languages
 on:
   schedule:
     - cron: "0 3 * * *" 
+  push:
+    paths:
+      - ".github/workflows/stats.yml"
   workflow_dispatch:
 
 jobs:
   build:
+  workflow_dispatch:
     runs-on: ubuntu-latest
 
     permissions:
