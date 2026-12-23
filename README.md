@@ -13,7 +13,7 @@
 ![GitHub Streak](./profile/streak.svg)
 
 # 🔝 Top Languages Breakdown
-![](https://github-contributor-stats.vercel.app/api?username=minisketOriG&limit=5&theme=blue_navy&combine_all_yearly_contributions=true)
+![Stats](./profile/top-langs.svg)
 
 ---
 <!--Snake Game-->
