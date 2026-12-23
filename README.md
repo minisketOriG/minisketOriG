@@ -12,6 +12,10 @@
 # 📊 GitHub Stats:
 [![GitHub Streak](https://streak-stats.demolab.com?user=minisketOriG&theme=blue-navy&hide_border=true&border_radius=10)](https://git.io/streak-stats)
 
+<img src="./profile/streak.svg" alt="GitHub Streak">
+
+![GitHub Streak](https://github.com/MiniSkeTOriG/MiniSkeTOriG/profile/streak.svg)
+
 # 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=minisketOriG&limit=5&theme=blue_navy&combine_all_yearly_contributions=true)
 
