@@ -3,7 +3,7 @@
 # 💫 About Me:
 👋 Hi, I’m minisketOriG, A full-stack developer with commitment to building software and providing solutions to people and businesses.
 
-## 🥷 This is my life:
+# 🥷 This is my life:
 <img src="assets/programmergif.gif" width="80%" height="500px" alt="my gif"/>
 
 # 💻 Tech Stack:
